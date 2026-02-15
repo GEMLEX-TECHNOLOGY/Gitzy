@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: .devcontainer/Dockerfile
+    volumes:
+      - ..:/workspaces/gitzy:cached
+      - /workspaces/gitzy/node_modules
+      - vscode-bash-history:/home/node/.bash_history
+
+    command: sleep infinity
+
+volumes:
+  vscode-bash-history:

@@ -1,0 +1,32 @@
+{
+  "name": "Gitzy",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspaces/gitzy",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true,
+        "workbench.iconTheme": "material-icon-theme",
+        "workbench.colorTheme": "Orangey (Darker 2)"
+      },
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "dsznajder.es7-react-js-snippets",
+        "pnpm.pnpm-vscode",
+        "bradlc.vscode-tailwindcss",
+        "PKief.material-icon-theme",
+        "GitHub.vscode-pull-request-github",
+        "ricafolio.orangey-vscode-theme"
+      ]
+    }
+  },
+  "forwardPorts": [5173],
+  "remoteUser": "node",
+  "postCreateCommand": "sudo chown -R node:node . && pnpm install"
+}
