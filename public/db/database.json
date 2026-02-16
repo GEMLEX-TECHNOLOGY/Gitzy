@@ -1,8 +1,64 @@
-[
-  {
-    "id": 1,
-    "title": "Terraria",
-    "description": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Molestias optio officiis dolore, perferendis quam tempore sed ullam voluptas, fuga id corporis laboriosam non dolorum, debitis voluptate facilis illo harum earum.",
-    "languajes": ["C#", ".Net"]
-  }
-]
+{
+  "repositories": [
+    {
+      "id": 1,
+      "name": "E-Commerce Pro",
+      "url": "https://github.com/user/ecommerce-pro",
+      "platform": "Github",
+      "language": "JavaScript",
+      "type": "Web",
+      "quality_score": 85,
+      "last_analysis": "2026-02-10"
+    },
+    {
+      "id": 2,
+      "name": "Data-Analyzer-Py",
+      "url": "https://github.com/analytics/data-py",
+      "platform": "Github",
+      "language": "Python",
+      "type": "Data Science",
+      "quality_score": 92,
+      "last_analysis": "2026-02-14"
+    },
+    {
+      "id": 3,
+      "name": "Finance-App-Mobile",
+      "url": "https://gitlab.com/fintech/mobile-app",
+      "platform": "Gitlab",
+      "language": "TypeScript",
+      "type": "Mobile",
+      "quality_score": 78,
+      "last_analysis": "2026-01-20"
+    },
+    {
+      "id": 4,
+      "name": "Cloud-Infrastructure-Lib",
+      "url": "https://dev.azure.com/org/project/infra-lib",
+      "platform": "Azure DevOps",
+      "language": "Go",
+      "type": "Library",
+      "quality_score": 95,
+      "last_analysis": "2026-02-12"
+    },
+    {
+      "id": 5,
+      "name": "DevOps-Automation-Scripts",
+      "url": "https://github.com/devops-world/scripts",
+      "platform": "Github",
+      "language": "Python",
+      "type": "DevOps",
+      "quality_score": 88,
+      "last_analysis": "2026-02-11"
+    },
+    {
+      "id": 6,
+      "name": "Enterprise-Backend-Java",
+      "url": "https://gitlab.com/enterprise/backend",
+      "platform": "Gitlab",
+      "language": "Java",
+      "type": "Web",
+      "quality_score": 90,
+      "last_analysis": "2026-02-05"
+    }
+  ]
+}
