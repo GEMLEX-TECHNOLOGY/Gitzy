@@ -2,63 +2,300 @@
   "repositories": [
     {
       "id": 1,
-      "name": "E-Commerce Pro",
-      "url": "https://github.com/user/ecommerce-pro",
+      "name": "ClamosBot",
+      "owner": "Reexxy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/74213101?v=4",
+      "url": "https://github.com/Reexxy/ClamosBot",
       "platform": "Github",
-      "language": "JavaScript",
-      "type": "Web",
-      "quality_score": 85,
-      "last_analysis": "2026-02-10"
+      "branch": "main",
+      "stars": 12,
+      "forks": 2,
+      "last_update": "hace 1 mes",
+      "language": "TypeScript",
+      "quality_score": 88,
+      "files": [
+        { "id": 101, "name": "prisma", "type": "tree", "size": null },
+        { "id": 102, "name": "src", "type": "tree", "size": null },
+        { "id": 103, "name": ".gitignore", "type": "blob", "size": "0.3KB" },
+        {
+          "id": 104,
+          "name": "docker-compose.yaml",
+          "type": "blob",
+          "size": "350B"
+        }
+      ]
     },
     {
       "id": 2,
-      "name": "Data-Analyzer-Py",
-      "url": "https://github.com/analytics/data-py",
+      "name": "react-dashboard",
+      "owner": "DevCreative",
+      "avatar_url": "https://i.pravatar.cc/150?u=devc",
+      "url": "https://github.com/devcreative/react-dashboard",
       "platform": "Github",
-      "language": "Python",
-      "type": "Data Science",
-      "quality_score": 92,
-      "last_analysis": "2026-02-14"
+      "branch": "master",
+      "stars": 1450,
+      "forks": 320,
+      "last_update": "hace 2 días",
+      "language": "JavaScript",
+      "quality_score": 94,
+      "files": [
+        { "id": 201, "name": "public", "type": "tree", "size": null },
+        { "id": 202, "name": "package.json", "type": "blob", "size": "1.2KB" },
+        {
+          "id": 203,
+          "name": "tailwind.config.js",
+          "type": "blob",
+          "size": "2.4KB"
+        }
+      ]
     },
     {
       "id": 3,
-      "name": "Finance-App-Mobile",
-      "url": "https://gitlab.com/fintech/mobile-app",
-      "platform": "Gitlab",
-      "language": "TypeScript",
-      "type": "Mobile",
-      "quality_score": 78,
-      "last_analysis": "2026-01-20"
+      "name": "fastapi-core",
+      "owner": "PythonLover",
+      "avatar_url": "https://i.pravatar.cc/150?u=pyth",
+      "url": "https://github.com/pythonlover/fastapi-core",
+      "platform": "Github",
+      "branch": "main",
+      "stars": 89,
+      "forks": 15,
+      "last_update": "hace 5 horas",
+      "language": "Python",
+      "quality_score": 91,
+      "files": [
+        { "id": 301, "name": "app", "type": "tree", "size": null },
+        { "id": 302, "name": "main.py", "type": "blob", "size": "800B" },
+        {
+          "id": 303,
+          "name": "requirements.txt",
+          "type": "blob",
+          "size": "120B"
+        }
+      ]
     },
     {
       "id": 4,
-      "name": "Cloud-Infrastructure-Lib",
-      "url": "https://dev.azure.com/org/project/infra-lib",
-      "platform": "Azure DevOps",
-      "language": "Go",
-      "type": "Library",
-      "quality_score": 95,
-      "last_analysis": "2026-02-12"
+      "name": "threejs-scene",
+      "owner": "GraphicArt",
+      "avatar_url": "https://i.pravatar.cc/150?u=three",
+      "url": "https://github.com/graphic/threejs-scene",
+      "platform": "Github",
+      "branch": "main",
+      "stars": 230,
+      "forks": 45,
+      "last_update": "hace 3 semanas",
+      "language": "JavaScript",
+      "quality_score": 79,
+      "files": [
+        { "id": 401, "name": "assets", "type": "tree", "size": null },
+        { "id": 402, "name": "scene.js", "type": "blob", "size": "15KB" }
+      ]
     },
     {
       "id": 5,
-      "name": "DevOps-Automation-Scripts",
-      "url": "https://github.com/devops-world/scripts",
+      "name": "rust-cli-tool",
+      "owner": "FerrisWheel",
+      "avatar_url": "https://i.pravatar.cc/150?u=rust",
+      "url": "https://github.com/ferris/cli-tool",
       "platform": "Github",
-      "language": "Python",
-      "type": "DevOps",
-      "quality_score": 88,
-      "last_analysis": "2026-02-11"
+      "branch": "stable",
+      "stars": 540,
+      "forks": 80,
+      "last_update": "hace 10 meses",
+      "language": "Go",
+      "quality_score": 96,
+      "files": [
+        { "id": 501, "name": "src", "type": "tree", "size": null },
+        { "id": 502, "name": "Cargo.toml", "type": "blob", "size": "450B" }
+      ]
     },
     {
       "id": 6,
-      "name": "Enterprise-Backend-Java",
-      "url": "https://gitlab.com/enterprise/backend",
+      "name": "enterprise-java",
+      "owner": "GitLabCorp",
+      "avatar_url": "https://i.pravatar.cc/150?u=gl1",
+      "url": "https://gitlab.com/gitlabcorp/enterprise-java",
       "platform": "Gitlab",
+      "branch": "v2-stable",
+      "stars": 45,
+      "forks": 10,
+      "last_update": "hace 4 días",
       "language": "Java",
-      "type": "Web",
-      "quality_score": 90,
-      "last_analysis": "2026-02-05"
+      "quality_score": 85,
+      "files": [
+        { "id": 601, "name": "com", "type": "tree", "size": null },
+        { "id": 602, "name": "pom.xml", "type": "blob", "size": "4.2KB" }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "ci-templates",
+      "owner": "DevOpsPros",
+      "avatar_url": "https://i.pravatar.cc/150?u=gl2",
+      "url": "https://gitlab.com/devops/ci-templates",
+      "platform": "Gitlab",
+      "branch": "main",
+      "stars": 120,
+      "forks": 60,
+      "last_update": "hace 1 año",
+      "language": "Python",
+      "quality_score": 92,
+      "files": [
+        { "id": 701, "name": ".gitlab-ci.yml", "type": "blob", "size": "8.5KB" }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "mobile-sdk-ios",
+      "owner": "FinTechApp",
+      "avatar_url": "https://i.pravatar.cc/150?u=gl3",
+      "url": "https://gitlab.com/fintech/sdk-ios",
+      "platform": "Gitlab",
+      "branch": "develop",
+      "stars": 12,
+      "forks": 1,
+      "last_update": "hace 2 meses",
+      "language": "TypeScript",
+      "quality_score": 77,
+      "files": [
+        { "id": 801, "name": "SDK", "type": "tree", "size": null },
+        { "id": 802, "name": "README.md", "type": "blob", "size": "2.1KB" }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "internal-docs",
+      "owner": "SecretTeam",
+      "avatar_url": "https://i.pravatar.cc/150?u=gl4",
+      "url": "https://gitlab.com/secret/docs",
+      "platform": "Gitlab",
+      "branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "last_update": "hace 6 meses",
+      "language": "JavaScript",
+      "quality_score": 65,
+      "files": [
+        { "id": 901, "name": "index.md", "type": "blob", "size": "500B" }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "ruby-on-rails-api",
+      "owner": "RailsDevs",
+      "avatar_url": "https://i.pravatar.cc/150?u=gl5",
+      "url": "https://gitlab.com/rails/api-template",
+      "platform": "Gitlab",
+      "branch": "main",
+      "stars": 330,
+      "forks": 45,
+      "last_update": "hace 1 semana",
+      "language": "Python",
+      "quality_score": 89,
+      "files": [
+        { "id": 1001, "name": "app", "type": "tree", "size": null },
+        { "id": 1002, "name": "Gemfile", "type": "blob", "size": "1.1KB" }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "cloud-infra-az",
+      "owner": "MicrosoftOrg",
+      "avatar_url": "https://i.pravatar.cc/150?u=az1",
+      "url": "https://dev.azure.com/ms/cloud-infra",
+      "platform": "Azure DevOps",
+      "branch": "production",
+      "stars": 0,
+      "forks": 5,
+      "last_update": "hace 2 horas",
+      "language": "Go",
+      "quality_score": 95,
+      "files": [
+        { "id": 1101, "name": "terraform", "type": "tree", "size": null },
+        {
+          "id": 1102,
+          "name": "azure-pipelines.yml",
+          "type": "blob",
+          "size": "3.3KB"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "dot-net-microservice",
+      "owner": "BankSystem",
+      "avatar_url": "https://i.pravatar.cc/150?u=az2",
+      "url": "https://dev.azure.com/bank/core-api",
+      "platform": "Azure DevOps",
+      "branch": "main",
+      "stars": 0,
+      "forks": 12,
+      "last_update": "hace 5 días",
+      "language": "Java",
+      "quality_score": 82,
+      "files": [
+        { "id": 1201, "name": "Services", "type": "tree", "size": null },
+        { "id": 1202, "name": "Program.cs", "type": "blob", "size": "1.5KB" }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "legacy-migration",
+      "owner": "OldCorp",
+      "avatar_url": "https://i.pravatar.cc/150?u=az3",
+      "url": "https://dev.azure.com/old/migration",
+      "platform": "Azure DevOps",
+      "branch": "legacy",
+      "stars": 0,
+      "forks": 0,
+      "last_update": "hace 2 años",
+      "language": "Python",
+      "quality_score": 45,
+      "files": [
+        { "id": 1301, "name": "scripts", "type": "tree", "size": null },
+        { "id": 1302, "name": "old_config.xml", "type": "blob", "size": "12KB" }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "sql-database-proj",
+      "owner": "DataTeam",
+      "avatar_url": "https://i.pravatar.cc/150?u=az4",
+      "url": "https://dev.azure.com/data/sql-proj",
+      "platform": "Azure DevOps",
+      "branch": "main",
+      "stars": 0,
+      "forks": 8,
+      "last_update": "hace 1 mes",
+      "language": "Go",
+      "quality_score": 87,
+      "files": [
+        { "id": 1401, "name": "tables", "type": "tree", "size": null },
+        { "id": 1402, "name": "seed.sql", "type": "blob", "size": "5.5KB" }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "k8s-manifests",
+      "owner": "CloudNative",
+      "avatar_url": "https://i.pravatar.cc/150?u=az5",
+      "url": "https://dev.azure.com/cloud/k8s",
+      "platform": "Azure DevOps",
+      "branch": "main",
+      "stars": 0,
+      "forks": 30,
+      "last_update": "hace 6 horas",
+      "language": "Python",
+      "quality_score": 93,
+      "files": [
+        { "id": 1501, "name": "ingress.yaml", "type": "blob", "size": "1.2KB" },
+        {
+          "id": 1502,
+          "name": "deployment.yaml",
+          "type": "blob",
+          "size": "2.8KB"
+        }
+      ]
     }
   ]
 }
