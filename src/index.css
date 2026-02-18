@@ -9,3 +9,11 @@
     @apply transition-colors duration-300 ease-in-out;
   }
 }
+
+:root {
+  --error-bg: #ffffff;
+}
+
+.dark {
+  --error-bg: #1b2638;
+}
